@@ -2791,6 +2791,20 @@ window.HIGHLIGHTS = {
      "ch": "MotoGP"
     },
     {
+     "id": "_AI6Y1wQVO8",
+     "kind": "sprint",
+     "prio": 6,
+     "title": "Top 3 Tissot Sprint Moments 💨 | 2026 Valencia GP",
+     "ch": "MotoGP"
+    },
+    {
+     "id": "2TUOCK0qjs0",
+     "kind": "sprint",
+     "prio": 6,
+     "title": "Aborted Tissot Sprint Start | 2026 Valencia GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "mRl3BI3LJ8s",
      "kind": "qualifying",
      "prio": 9,
