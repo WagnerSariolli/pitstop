@@ -1,8 +1,8 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-11-28T18:57:27.399Z",
+ "generated": "2026-11-29T00:39:22.091Z",
  "f1": {
-  "round": 21,
+  "round": 22,
   "drivers": [
    {
     "key": 12,
@@ -355,7 +355,7 @@ window.LIVE = {
    }
   },
   "hero": {
-   "kicker": "Líder do campeonato · após 21 de 23 etapas",
+   "kicker": "Líder do campeonato · após 22 de 23 etapas",
    "stats": [
     [
      "Pontos",
@@ -370,18 +370,18 @@ window.LIVE = {
      "+98"
     ]
    ],
-   "lede": "Kimi Antonelli lidera o campeonato com 402 pontos e 98 pontos de vantagem sobre Max Verstappen, depois de 21 de 23 etapas."
+   "lede": "Kimi Antonelli lidera o campeonato com 402 pontos e 98 pontos de vantagem sobre Max Verstappen, depois de 22 de 23 etapas."
   },
   "status": "Antonelli lidera com 98 pts de vantagem",
   "en": {
    "hero": {
-    "kicker": "Championship leader · after 21 of 23 rounds",
-    "lede": "Kimi Antonelli leads the championship with 402 points, 98 points clear of Max Verstappen, after 21 of 23 rounds."
+    "kicker": "Championship leader · after 22 of 23 rounds",
+    "lede": "Kimi Antonelli leads the championship with 402 points, 98 points clear of Max Verstappen, after 22 of 23 rounds."
    },
    "status": "Antonelli leads by 98 pts",
-   "updated": "Updated after round 21: Las Vegas, 21 Nov."
+   "updated": "Updated after round 22: Qatar, 29 Nov."
   },
-  "updated": "Atualizado após a etapa 21: Las Vegas, 21 nov.",
+  "updated": "Atualizado após a etapa 22: Catar, 29 nov.",
   "standings": [
    [
     {

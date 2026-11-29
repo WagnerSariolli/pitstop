@@ -1692,6 +1692,35 @@ window.HIGHLIGHTS = {
    ],
    "photos": [],
    "photosChecked": "2026-11-28T10:27:16.918Z"
+  },
+  "22": {
+   "videos": [
+    {
+     "id": "lobUp4hj2ts",
+     "kind": "react",
+     "prio": 8,
+     "title": "Drivers React To Qualifying | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "OQDj5JHk_lQ",
+     "kind": "qualifying",
+     "prio": 9,
+     "title": "George Russell's Pole Lap | 2026 Qatar Grand Prix | Pirelli",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "XgIpc_kWIwo",
+     "kind": "qualifying",
+     "prio": 9,
+     "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    }
+   ],
+   "photos": []
   }
  },
  "motogp": {
@@ -2802,6 +2831,13 @@ window.HIGHLIGHTS = {
      "kind": "sprint",
      "prio": 6,
      "title": "Aborted Tissot Sprint Start | 2026 Valencia GP",
+     "ch": "MotoGP"
+    },
+    {
+     "id": "HKQOPEQ6oYQ",
+     "kind": "sprint",
+     "prio": 6,
+     "title": "Marc's Sprint Start Drama 😳 | 2026 Valencia GP",
      "ch": "MotoGP"
     },
     {
