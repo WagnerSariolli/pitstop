@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-11-29T00:39:22.091Z",
+ "generated": "2026-11-29T17:51:10.121Z",
  "f1": {
   "round": 22,
   "drivers": [
@@ -606,21 +606,21 @@ window.LIVE = {
   ]
  },
  "motogp": {
-  "round": 21,
+  "round": 22,
   "drivers": [
    {
     "key": 93,
     "pos": 1,
-    "pts": 439,
+    "pts": 459,
     "wins": 7,
-    "podiums": 8,
+    "podiums": 9,
     "name": "Marc Márquez",
     "team": "ducati"
    },
    {
     "key": 72,
     "pos": 2,
-    "pts": 406,
+    "pts": 419,
     "wins": 7,
     "podiums": 13,
     "name": "Marco Bezzecchi",
@@ -629,7 +629,7 @@ window.LIVE = {
    {
     "key": 89,
     "pos": 3,
-    "pts": 405,
+    "pts": 416,
     "wins": 1,
     "podiums": 10,
     "name": "Jorge Martín",
@@ -638,16 +638,16 @@ window.LIVE = {
    {
     "key": 37,
     "pos": 4,
-    "pts": 318,
+    "pts": 334,
     "wins": 1,
-    "podiums": 7,
+    "podiums": 8,
     "name": "Pedro Acosta",
     "team": "ktm"
    },
    {
     "key": 79,
     "pos": 5,
-    "pts": 315,
+    "pts": 325,
     "wins": 1,
     "podiums": 4,
     "name": "Ai Ogura",
@@ -656,7 +656,7 @@ window.LIVE = {
    {
     "key": 49,
     "pos": 6,
-    "pts": 303,
+    "pts": 310,
     "wins": 1,
     "podiums": 3,
     "name": "Fabio Di Giannantonio",
@@ -665,9 +665,9 @@ window.LIVE = {
    {
     "key": 25,
     "pos": 7,
-    "pts": 283,
-    "wins": 1,
-    "podiums": 7,
+    "pts": 308,
+    "wins": 2,
+    "podiums": 8,
     "name": "Raúl Fernández",
     "team": "trackhouse"
    },
@@ -692,7 +692,7 @@ window.LIVE = {
    {
     "key": 23,
     "pos": 10,
-    "pts": 159,
+    "pts": 167,
     "wins": 0,
     "podiums": 0,
     "name": "Enea Bastianini",
@@ -701,7 +701,7 @@ window.LIVE = {
    {
     "key": 54,
     "pos": 11,
-    "pts": 139,
+    "pts": 148,
     "wins": 0,
     "podiums": 1,
     "name": "Fermín Aldeguer",
@@ -719,7 +719,7 @@ window.LIVE = {
    {
     "key": 10,
     "pos": 13,
-    "pts": 124,
+    "pts": 125,
     "wins": 0,
     "podiums": 0,
     "name": "Luca Marini",
@@ -728,7 +728,7 @@ window.LIVE = {
    {
     "key": 20,
     "pos": 14,
-    "pts": 85,
+    "pts": 87,
     "wins": 0,
     "podiums": 0,
     "name": "Fabio Quartararo",
@@ -737,7 +737,7 @@ window.LIVE = {
    {
     "key": 11,
     "pos": 15,
-    "pts": 78,
+    "pts": 82,
     "wins": 0,
     "podiums": 0,
     "name": "Diogo Moreira",
@@ -755,29 +755,29 @@ window.LIVE = {
    {
     "key": 5,
     "pos": 17,
-    "pts": 63,
+    "pts": 66,
     "wins": 0,
     "podiums": 0,
     "name": "Johann Zarco",
     "team": "lcr"
    },
    {
-    "key": 43,
+    "key": 36,
     "pos": 18,
+    "pts": 39,
+    "wins": 0,
+    "podiums": 0,
+    "name": "Joan Mir",
+    "team": "hrc"
+   },
+   {
+    "key": 43,
+    "pos": 19,
     "pts": 34,
     "wins": 0,
     "podiums": 0,
     "name": "Jack Miller",
     "team": "pramac"
-   },
-   {
-    "key": 36,
-    "pos": 19,
-    "pts": 33,
-    "wins": 0,
-    "podiums": 0,
-    "name": "Joan Mir",
-    "team": "hrc"
    },
    {
     "key": 42,
@@ -818,7 +818,7 @@ window.LIVE = {
    {
     "key": null,
     "pos": 24,
-    "pts": 6,
+    "pts": 11,
     "wins": 0,
     "podiums": 0,
     "name": "Pol Espargaro",
@@ -910,52 +910,52 @@ window.LIVE = {
    {
     "id": "aprilia",
     "pos": 1,
-    "pts": 811
+    "pts": 835
    },
    {
     "id": "ducati",
     "pos": 2,
-    "pts": 637
+    "pts": 657
    },
    {
     "id": "trackhouse",
     "pos": 3,
-    "pts": 598
+    "pts": 633
    },
    {
     "id": "ktm",
     "pos": 4,
-    "pts": 447
+    "pts": 463
    },
    {
     "id": "vr46",
     "pos": 5,
-    "pts": 374
+    "pts": 381
    },
    {
     "id": "gresini",
     "pos": 6,
-    "pts": 347
+    "pts": 356
    },
    {
     "id": "tech3",
     "pos": 7,
-    "pts": 182
+    "pts": 195
    },
    {
     "id": "hrc",
     "pos": 8,
-    "pts": 165
+    "pts": 172
    },
    {
     "id": "lcr",
     "pos": 9,
-    "pts": 141
+    "pts": 148
    },
    {
     "id": "yamaha",
     "pos": 10,
-    "pts": 116
+    "pts": 118
    },
    {
     "id": "pramac",
@@ -1043,25 +1043,29 @@ window.LIVE = {
    "21": {
     "winner": "Bezzecchi",
     "team": "aprilia"
+   },
+   "22": {
+    "winner": "Fernández",
+    "team": "trackhouse"
    }
   },
   "hero": {
-   "kicker": "Líder do campeonato · após 21 de 22 etapas",
+   "kicker": "Campeão 2026",
    "stats": [
     [
      "Pontos",
-     "439"
+     "459"
     ],
     [
      "Pódios",
-     "8"
+     "9"
     ],
     [
      "Vantagem",
-     "+33"
+     "+40"
     ]
    ],
-   "lede": "Marc Márquez lidera o campeonato com 439 pontos e 33 pontos de vantagem sobre Marco Bezzecchi, depois de 21 de 22 etapas.",
+   "lede": "Marc Márquez conquistou o título de 2026 com 459 pontos, 40 pontos à frente de Marco Bezzecchi.",
    "number": "93",
    "first": "Marc",
    "last": "Márquez",
@@ -1069,61 +1073,61 @@ window.LIVE = {
    "img": "img/motogp/23e50438.webp",
    "alt": "Marc Márquez"
   },
-  "status": "Márquez lidera com 33 pts de vantagem",
+  "status": "Márquez é campeão de 2026",
   "en": {
    "hero": {
-    "kicker": "Championship leader · after 21 of 22 rounds",
-    "lede": "Marc Márquez leads the championship with 439 points, 33 points clear of Marco Bezzecchi, after 21 of 22 rounds.",
+    "kicker": "2026 champion",
+    "lede": "Marc Márquez won the 2026 title with 459 points, 40 points ahead of Marco Bezzecchi.",
     "first": "Marc",
     "alt": "Marc Márquez"
    },
-   "status": "Márquez leads by 33 pts",
-   "updated": "Updated after round 21: Portugal, 22 Nov."
+   "status": "Márquez is the 2026 champion",
+   "updated": "Updated after round 22: Valencia, 29 Nov."
   },
-  "updated": "Atualizado após a etapa 21: Portugal, 22 nov.",
+  "updated": "Atualizado após a etapa 22: Valência, 29 nov.",
   "standings": [
    [
     {
      "pos": 1,
      "name": "Marc Márquez",
      "team": "ducati",
-     "pts": 439
+     "pts": 459
     },
     {
      "pos": 2,
      "name": "Marco Bezzecchi",
      "team": "aprilia",
-     "pts": 406
+     "pts": 419
     },
     {
      "pos": 3,
      "name": "Jorge Martín",
      "team": "aprilia",
-     "pts": 405
+     "pts": 416
     },
     {
      "pos": 4,
      "name": "Pedro Acosta",
      "team": "ktm",
-     "pts": 318
+     "pts": 334
     },
     {
      "pos": 5,
      "name": "Ai Ogura",
      "team": "trackhouse",
-     "pts": 315
+     "pts": 325
     },
     {
      "pos": 6,
      "name": "Fabio Di Giannantonio",
      "team": "vr46",
-     "pts": 303
+     "pts": 310
     },
     {
      "pos": 7,
      "name": "Raúl Fernández",
      "team": "trackhouse",
-     "pts": 283
+     "pts": 308
     },
     {
      "pos": 8,
@@ -1141,13 +1145,13 @@ window.LIVE = {
      "pos": 10,
      "name": "Enea Bastianini",
      "team": "tech3",
-     "pts": 159
+     "pts": 167
     },
     {
      "pos": 11,
      "name": "Fermín Aldeguer",
      "team": "gresini",
-     "pts": 139
+     "pts": 148
     },
     {
      "pos": 12,
@@ -1159,19 +1163,19 @@ window.LIVE = {
      "pos": 13,
      "name": "Luca Marini",
      "team": "hrc",
-     "pts": 124
+     "pts": 125
     },
     {
      "pos": 14,
      "name": "Fabio Quartararo",
      "team": "yamaha",
-     "pts": 85
+     "pts": 87
     },
     {
      "pos": 15,
      "name": "Diogo Moreira",
      "team": "lcr",
-     "pts": 78
+     "pts": 82
     },
     {
      "pos": 16,
@@ -1183,19 +1187,19 @@ window.LIVE = {
      "pos": 17,
      "name": "Johann Zarco",
      "team": "lcr",
-     "pts": 63
+     "pts": 66
     },
     {
      "pos": 18,
-     "name": "Jack Miller",
-     "team": "pramac",
-     "pts": 34
+     "name": "Joan Mir",
+     "team": "hrc",
+     "pts": 39
     },
     {
      "pos": 19,
-     "name": "Joan Mir",
-     "team": "hrc",
-     "pts": 33
+     "name": "Jack Miller",
+     "team": "pramac",
+     "pts": 34
     },
     {
      "pos": 20,
@@ -1225,7 +1229,7 @@ window.LIVE = {
      "pos": 24,
      "name": "Pol Espargaro",
      "team": "tech3",
-     "pts": 6
+     "pts": 11
     },
     {
      "pos": 25,
@@ -1287,70 +1291,70 @@ window.LIVE = {
      "pos": 1,
      "name": "Aprilia Racing",
      "team": "aprilia",
-     "pts": 811,
+     "pts": 835,
      "sub": "Aprilia RS-GP26"
     },
     {
      "pos": 2,
      "name": "Ducati Lenovo",
      "team": "ducati",
-     "pts": 637,
+     "pts": 657,
      "sub": "Ducati Desmosedici GP26"
     },
     {
      "pos": 3,
      "name": "Trackhouse",
      "team": "trackhouse",
-     "pts": 598,
+     "pts": 633,
      "sub": "Aprilia RS-GP26"
     },
     {
      "pos": 4,
      "name": "KTM",
      "team": "ktm",
-     "pts": 447,
+     "pts": 463,
      "sub": "KTM RC16"
     },
     {
      "pos": 5,
      "name": "VR46",
      "team": "vr46",
-     "pts": 374,
+     "pts": 381,
      "sub": "Ducati Desmosedici GP26"
     },
     {
      "pos": 6,
      "name": "Gresini",
      "team": "gresini",
-     "pts": 347,
+     "pts": 356,
      "sub": "Ducati Desmosedici GP25"
     },
     {
      "pos": 7,
      "name": "Tech3",
      "team": "tech3",
-     "pts": 182,
+     "pts": 195,
      "sub": "KTM RC16"
     },
     {
      "pos": 8,
      "name": "Honda HRC",
      "team": "hrc",
-     "pts": 165,
+     "pts": 172,
      "sub": "Honda RC213V"
     },
     {
      "pos": 9,
      "name": "LCR Honda",
      "team": "lcr",
-     "pts": 141,
+     "pts": 148,
      "sub": "Honda RC213V"
     },
     {
      "pos": 10,
      "name": "Yamaha",
      "team": "yamaha",
-     "pts": 116,
+     "pts": 118,
      "sub": "Yamaha YZR-M1"
     },
     {

@@ -1583,7 +1583,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:15.918Z"
+   "photosChecked": "2026-11-29T17:51:14.259Z"
   },
   "20": {
    "videos": [
@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:16.420Z"
+   "photosChecked": "2026-11-29T17:51:14.727Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:16.918Z"
+   "photosChecked": "2026-11-29T17:51:15.191Z"
   },
   "22": {
    "videos": [
@@ -2753,7 +2753,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:17.495Z"
+   "photosChecked": "2026-11-29T17:51:15.853Z"
   },
   "21": {
    "videos": [
@@ -2801,10 +2801,17 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:17.992Z"
+   "photosChecked": "2026-11-29T17:51:16.329Z"
   },
   "22": {
    "videos": [
+    {
+     "id": "tLCgg0a-lkE",
+     "kind": "moments",
+     "prio": 2,
+     "title": "Best MotoGP Moments 🥹 | 2026 Valencia GP",
+     "ch": "MotoGP"
+    },
     {
      "id": "v-qvfanikG4",
      "kind": "epic",
@@ -2820,6 +2827,13 @@ window.HIGHLIGHTS = {
      "ch": "MotoGP"
     },
     {
+     "id": "SR0vHJPKx-I",
+     "kind": "epic",
+     "prio": 4,
+     "title": "Marc Marquez's final lap as a MotoGP rider ❤️ | 2026 Valencia GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "_AI6Y1wQVO8",
      "kind": "sprint",
      "prio": 6,
@@ -2832,23 +2846,10 @@ window.HIGHLIGHTS = {
      "prio": 6,
      "title": "Aborted Tissot Sprint Start | 2026 Valencia GP",
      "ch": "MotoGP"
-    },
-    {
-     "id": "HKQOPEQ6oYQ",
-     "kind": "sprint",
-     "prio": 6,
-     "title": "Marc's Sprint Start Drama 😳 | 2026 Valencia GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "mRl3BI3LJ8s",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Marc Marquez breaks lap record in the last 5 minutes of MotoGP Practice | 2026 Valencia GP",
-     "ch": "MotoGP"
     }
    ],
-   "photos": []
+   "photos": [],
+   "photosChecked": "2026-11-29T17:51:16.800Z"
   }
  },
  "wec": {
@@ -3348,7 +3349,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-28T10:27:18.580Z"
+   "photosChecked": "2026-11-29T17:51:17.374Z"
   }
  },
  "wrc": {
