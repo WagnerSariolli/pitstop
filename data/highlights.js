@@ -1696,10 +1696,26 @@ window.HIGHLIGHTS = {
   "22": {
    "videos": [
     {
+     "id": "G_FfByX4QBI",
+     "kind": "race",
+     "prio": 1,
+     "title": "Race Highlights | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "lobUp4hj2ts",
      "kind": "react",
      "prio": 8,
      "title": "Drivers React To Qualifying | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "DKdixNrWU4Q",
+     "kind": "react",
+     "prio": 8,
+     "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     },
@@ -1720,7 +1736,8 @@ window.HIGHLIGHTS = {
      "ext": true
     }
    ],
-   "photos": []
+   "photos": [],
+   "photosChecked": "2026-11-30T00:15:25.548Z"
   }
  },
  "motogp": {

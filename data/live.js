@@ -1,45 +1,45 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-11-29T17:51:10.121Z",
+ "generated": "2026-11-30T00:15:20.824Z",
  "f1": {
   "round": 22,
   "drivers": [
    {
     "key": 12,
     "pos": 1,
-    "pts": 402,
-    "wins": 9,
+    "pts": 427,
+    "wins": 10,
     "name": "Kimi Antonelli",
     "team": "mercedes"
    },
    {
     "key": 3,
     "pos": 2,
-    "pts": 304,
+    "pts": 316,
     "wins": 4,
     "name": "Max Verstappen",
     "team": "redbullracing"
    },
    {
-    "key": 44,
-    "pos": 3,
-    "pts": 267,
-    "wins": 1,
-    "name": "Lewis Hamilton",
-    "team": "ferrari"
-   },
-   {
     "key": 63,
-    "pos": 4,
-    "pts": 264,
+    "pos": 3,
+    "pts": 282,
     "wins": 3,
     "name": "George Russell",
     "team": "mercedes"
    },
    {
+    "key": 44,
+    "pos": 4,
+    "pts": 275,
+    "wins": 1,
+    "name": "Lewis Hamilton",
+    "team": "ferrari"
+   },
+   {
     "key": 1,
     "pos": 5,
-    "pts": 264,
+    "pts": 274,
     "wins": 3,
     "name": "Lando Norris",
     "team": "mclaren"
@@ -47,7 +47,7 @@ window.LIVE = {
    {
     "key": 16,
     "pos": 6,
-    "pts": 250,
+    "pts": 256,
     "wins": 1,
     "name": "Charles Leclerc",
     "team": "ferrari"
@@ -55,7 +55,7 @@ window.LIVE = {
    {
     "key": 81,
     "pos": 7,
-    "pts": 167,
+    "pts": 182,
     "wins": 0,
     "name": "Oscar Piastri",
     "team": "mclaren"
@@ -63,7 +63,7 @@ window.LIVE = {
    {
     "key": 6,
     "pos": 8,
-    "pts": 122,
+    "pts": 126,
     "wins": 0,
     "name": "Isack Hadjar",
     "team": "redbullracing"
@@ -71,7 +71,7 @@ window.LIVE = {
    {
     "key": 30,
     "pos": 9,
-    "pts": 89,
+    "pts": 91,
     "wins": 0,
     "name": "Liam Lawson",
     "team": "racingbulls"
@@ -111,7 +111,7 @@ window.LIVE = {
    {
     "key": 5,
     "pos": 14,
-    "pts": 14,
+    "pts": 15,
     "wins": 0,
     "name": "Gabriel Bortoleto",
     "team": "audi"
@@ -209,27 +209,27 @@ window.LIVE = {
    {
     "id": "mercedes",
     "pos": 1,
-    "pts": 666
+    "pts": 709
    },
    {
     "id": "ferrari",
     "pos": 2,
-    "pts": 517
+    "pts": 531
    },
    {
     "id": "redbullracing",
     "pos": 3,
-    "pts": 440
+    "pts": 456
    },
    {
     "id": "mclaren",
     "pos": 4,
-    "pts": 431
+    "pts": 456
    },
    {
     "id": "racingbulls",
     "pos": 5,
-    "pts": 114
+    "pts": 116
    },
    {
     "id": "alpine",
@@ -244,7 +244,7 @@ window.LIVE = {
    {
     "id": "audi",
     "pos": 8,
-    "pts": 28
+    "pts": 29
    },
    {
     "id": "williams",
@@ -348,7 +348,8 @@ window.LIVE = {
     "team": "redbullracing"
    },
    "22": {
-    "start": "2026-11-29T16:00:00Z"
+    "winner": "Antonelli",
+    "team": "mercedes"
    },
    "23": {
     "start": "2026-12-06T13:00:00Z"
@@ -359,26 +360,26 @@ window.LIVE = {
    "stats": [
     [
      "Pontos",
-     "402"
+     "427"
     ],
     [
      "Vitórias",
-     "9"
+     "10"
     ],
     [
      "Vantagem",
-     "+98"
+     "+111"
     ]
    ],
-   "lede": "Kimi Antonelli lidera o campeonato com 402 pontos e 98 pontos de vantagem sobre Max Verstappen, depois de 22 de 23 etapas."
+   "lede": "Kimi Antonelli lidera o campeonato com 427 pontos e 111 pontos de vantagem sobre Max Verstappen, depois de 22 de 23 etapas."
   },
-  "status": "Antonelli lidera com 98 pts de vantagem",
+  "status": "Antonelli lidera com 111 pts de vantagem",
   "en": {
    "hero": {
     "kicker": "Championship leader · after 22 of 23 rounds",
-    "lede": "Kimi Antonelli leads the championship with 402 points, 98 points clear of Max Verstappen, after 22 of 23 rounds."
+    "lede": "Kimi Antonelli leads the championship with 427 points, 111 points clear of Max Verstappen, after 22 of 23 rounds."
    },
-   "status": "Antonelli leads by 98 pts",
+   "status": "Antonelli leads by 111 pts",
    "updated": "Updated after round 22: Qatar, 29 Nov."
   },
   "updated": "Atualizado após a etapa 22: Catar, 29 nov.",
@@ -388,55 +389,55 @@ window.LIVE = {
      "pos": 1,
      "name": "Kimi Antonelli",
      "team": "mercedes",
-     "pts": 402
+     "pts": 427
     },
     {
      "pos": 2,
      "name": "Max Verstappen",
      "team": "redbullracing",
-     "pts": 304
+     "pts": 316
     },
     {
      "pos": 3,
-     "name": "Lewis Hamilton",
-     "team": "ferrari",
-     "pts": 267
+     "name": "George Russell",
+     "team": "mercedes",
+     "pts": 282
     },
     {
      "pos": 4,
-     "name": "George Russell",
-     "team": "mercedes",
-     "pts": 264
+     "name": "Lewis Hamilton",
+     "team": "ferrari",
+     "pts": 275
     },
     {
      "pos": 5,
      "name": "Lando Norris",
      "team": "mclaren",
-     "pts": 264
+     "pts": 274
     },
     {
      "pos": 6,
      "name": "Charles Leclerc",
      "team": "ferrari",
-     "pts": 250
+     "pts": 256
     },
     {
      "pos": 7,
      "name": "Oscar Piastri",
      "team": "mclaren",
-     "pts": 167
+     "pts": 182
     },
     {
      "pos": 8,
      "name": "Isack Hadjar",
      "team": "redbullracing",
-     "pts": 122
+     "pts": 126
     },
     {
      "pos": 9,
      "name": "Liam Lawson",
      "team": "racingbulls",
-     "pts": 89
+     "pts": 91
     },
     {
      "pos": 10,
@@ -466,7 +467,7 @@ window.LIVE = {
      "pos": 14,
      "name": "Gabriel Bortoleto",
      "team": "audi",
-     "pts": 14
+     "pts": 15
     },
     {
      "pos": 15,
@@ -540,31 +541,31 @@ window.LIVE = {
      "pos": 1,
      "name": "Mercedes",
      "team": "mercedes",
-     "pts": 666
+     "pts": 709
     },
     {
      "pos": 2,
      "name": "Ferrari",
      "team": "ferrari",
-     "pts": 517
+     "pts": 531
     },
     {
      "pos": 3,
      "name": "Red Bull Racing",
      "team": "redbullracing",
-     "pts": 440
+     "pts": 456
     },
     {
      "pos": 4,
      "name": "McLaren",
      "team": "mclaren",
-     "pts": 431
+     "pts": 456
     },
     {
      "pos": 5,
      "name": "Racing Bulls",
      "team": "racingbulls",
-     "pts": 114
+     "pts": 116
     },
     {
      "pos": 6,
@@ -582,7 +583,7 @@ window.LIVE = {
      "pos": 8,
      "name": "Audi",
      "team": "audi",
-     "pts": 28
+     "pts": 29
     },
     {
      "pos": 9,
