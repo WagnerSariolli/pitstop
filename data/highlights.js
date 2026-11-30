@@ -1583,7 +1583,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:14.259Z"
+   "photosChecked": "2026-11-30T22:35:35.967Z"
   },
   "20": {
    "videos": [
@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:14.727Z"
+   "photosChecked": "2026-11-30T22:35:36.439Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:15.191Z"
+   "photosChecked": "2026-11-30T22:35:36.918Z"
   },
   "22": {
    "videos": [
@@ -1700,6 +1700,14 @@ window.HIGHLIGHTS = {
      "kind": "race",
      "prio": 1,
      "title": "Race Highlights | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "0gcB2u-12hU",
+     "kind": "radio",
+     "prio": 7,
+     "title": "Radio Rewind | 2026 Qatar Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     },
@@ -2722,7 +2730,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T08:46:59.699Z"
+   "photosChecked": "2026-11-30T22:35:37.401Z"
   },
   "20": {
    "videos": [
@@ -2770,7 +2778,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:15.853Z"
+   "photosChecked": "2026-11-30T22:35:37.884Z"
   },
   "21": {
    "videos": [
@@ -2818,7 +2826,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:16.329Z"
+   "photosChecked": "2026-11-30T22:35:38.361Z"
   },
   "22": {
    "videos": [
@@ -2866,7 +2874,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:16.800Z"
+   "photosChecked": "2026-11-30T22:35:38.827Z"
   }
  },
  "wec": {
@@ -3366,7 +3374,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-29T17:51:17.374Z"
+   "photosChecked": "2026-11-30T22:35:39.372Z"
   }
  },
  "wrc": {
