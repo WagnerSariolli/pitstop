@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:36.439Z"
+   "photosChecked": "2026-12-02T10:53:14.287Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:36.918Z"
+   "photosChecked": "2026-12-02T10:53:14.963Z"
   },
   "22": {
    "videos": [
@@ -1700,6 +1700,22 @@ window.HIGHLIGHTS = {
      "kind": "race",
      "prio": 1,
      "title": "Race Highlights | 2026 Qatar Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "NZJrvLF2bX8",
+     "kind": "epic",
+     "prio": 4,
+     "title": "Kimi Antonelli's Fastest Lap | 2026 Qatar Grand Prix | DHL",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "zUSvNB-JBL0",
+     "kind": "onboard",
+     "prio": 5,
+     "title": "Top 10 Onboards | 2026 Qatar Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     },
@@ -1724,22 +1740,6 @@ window.HIGHLIGHTS = {
      "kind": "react",
      "prio": 8,
      "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
-     "ch": "FORMULA 1",
-     "ext": true
-    },
-    {
-     "id": "OQDj5JHk_lQ",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "George Russell's Pole Lap | 2026 Qatar Grand Prix | Pirelli",
-     "ch": "FORMULA 1",
-     "ext": true
-    },
-    {
-     "id": "XgIpc_kWIwo",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     }
@@ -2778,7 +2778,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:37.884Z"
+   "photosChecked": "2026-12-02T10:53:15.708Z"
   },
   "21": {
    "videos": [
@@ -2826,7 +2826,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:38.361Z"
+   "photosChecked": "2026-12-02T10:53:16.305Z"
   },
   "22": {
    "videos": [
@@ -2874,7 +2874,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:38.827Z"
+   "photosChecked": "2026-12-02T10:53:16.906Z"
   }
  },
  "wec": {
@@ -3374,7 +3374,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-11-30T22:35:39.372Z"
+   "photosChecked": "2026-12-02T10:53:17.618Z"
   }
  },
  "wrc": {
