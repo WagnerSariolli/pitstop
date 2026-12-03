@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:14.287Z"
+   "photosChecked": "2026-12-03T13:25:24.350Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:14.963Z"
+   "photosChecked": "2026-12-03T13:25:24.860Z"
   },
   "22": {
    "videos": [
@@ -1745,7 +1745,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-01T11:50:58.827Z"
+   "photosChecked": "2026-12-03T13:25:25.354Z"
   }
  },
  "motogp": {
@@ -2778,7 +2778,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:15.708Z"
+   "photosChecked": "2026-12-03T13:25:25.887Z"
   },
   "21": {
    "videos": [
@@ -2826,7 +2826,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:16.305Z"
+   "photosChecked": "2026-12-03T13:25:26.408Z"
   },
   "22": {
    "videos": [
@@ -2859,22 +2859,22 @@ window.HIGHLIGHTS = {
      "ch": "MotoGP"
     },
     {
-     "id": "_AI6Y1wQVO8",
-     "kind": "sprint",
-     "prio": 6,
-     "title": "Top 3 Tissot Sprint Moments 💨 | 2026 Valencia GP",
+     "id": "489Fqmb3n30",
+     "kind": "epic",
+     "prio": 4,
+     "title": "UNSEEN: The chequered flag falls for the last time for Marc Marquez 🥺 | 2026 Valencia GP",
      "ch": "MotoGP"
     },
     {
-     "id": "2TUOCK0qjs0",
-     "kind": "sprint",
-     "prio": 6,
-     "title": "Aborted Tissot Sprint Start | 2026 Valencia GP",
+     "id": "Ho6sXjjO-lA",
+     "kind": "epic",
+     "prio": 4,
+     "title": "Aprilia Make History Again: 2026 MotoGP Constructors' Champions 🏆 | 2026 Valencia GP",
      "ch": "MotoGP"
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:16.906Z"
+   "photosChecked": "2026-12-03T13:25:26.912Z"
   }
  },
  "wec": {
@@ -3374,7 +3374,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-02T10:53:17.618Z"
+   "photosChecked": "2026-12-03T13:25:27.604Z"
   }
  },
  "wrc": {
