@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:24.350Z"
+   "photosChecked": "2026-12-04T17:58:22.806Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:24.860Z"
+   "photosChecked": "2026-12-04T17:58:23.437Z"
   },
   "22": {
    "videos": [
@@ -1745,7 +1745,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:25.354Z"
+   "photosChecked": "2026-12-04T17:58:24.031Z"
   }
  },
  "motogp": {
@@ -2778,7 +2778,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:25.887Z"
+   "photosChecked": "2026-12-04T17:58:24.699Z"
   },
   "21": {
    "videos": [
@@ -2826,7 +2826,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:26.408Z"
+   "photosChecked": "2026-12-04T17:58:25.329Z"
   },
   "22": {
    "videos": [
@@ -2874,7 +2874,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:26.912Z"
+   "photosChecked": "2026-12-04T17:58:25.930Z"
   }
  },
  "wec": {
@@ -3374,7 +3374,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-03T13:25:27.604Z"
+   "photosChecked": "2026-12-04T17:58:26.681Z"
   }
  },
  "wrc": {
