@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:22.806Z"
+   "photosChecked": "2026-12-05T17:59:12.512Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:23.437Z"
+   "photosChecked": "2026-12-05T17:59:13.002Z"
   },
   "22": {
    "videos": [
@@ -1745,7 +1745,20 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:24.031Z"
+   "photosChecked": "2026-12-05T17:59:13.518Z"
+  },
+  "23": {
+   "videos": [
+    {
+     "id": "slwwnfLeQyM",
+     "kind": "qualifying",
+     "prio": 9,
+     "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    }
+   ],
+   "photos": []
   }
  },
  "motogp": {
@@ -2778,7 +2791,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:24.699Z"
+   "photosChecked": "2026-12-05T17:59:14.050Z"
   },
   "21": {
    "videos": [
@@ -2826,7 +2839,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:25.329Z"
+   "photosChecked": "2026-12-05T17:59:14.555Z"
   },
   "22": {
    "videos": [
@@ -2874,7 +2887,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:25.930Z"
+   "photosChecked": "2026-12-05T17:59:15.050Z"
   }
  },
  "wec": {
@@ -3374,7 +3387,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-04T17:58:26.681Z"
+   "photosChecked": "2026-12-05T17:59:15.648Z"
   }
  },
  "wrc": {
