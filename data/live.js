@@ -1,13 +1,13 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-12-06T00:04:14.535Z",
+ "generated": "2026-12-06T23:22:30.883Z",
  "f1": {
   "round": 23,
   "drivers": [
    {
     "key": 12,
     "pos": 1,
-    "pts": 427,
+    "pts": 442,
     "wins": 10,
     "name": "Kimi Antonelli",
     "team": "mercedes"
@@ -15,39 +15,39 @@ window.LIVE = {
    {
     "key": 3,
     "pos": 2,
-    "pts": 316,
-    "wins": 4,
+    "pts": 341,
+    "wins": 5,
     "name": "Max Verstappen",
     "team": "redbullracing"
    },
    {
     "key": 63,
     "pos": 3,
-    "pts": 282,
+    "pts": 292,
     "wins": 3,
     "name": "George Russell",
     "team": "mercedes"
    },
    {
-    "key": 44,
-    "pos": 4,
-    "pts": 275,
-    "wins": 1,
-    "name": "Lewis Hamilton",
-    "team": "ferrari"
-   },
-   {
     "key": 1,
-    "pos": 5,
-    "pts": 274,
+    "pos": 4,
+    "pts": 286,
     "wins": 3,
     "name": "Lando Norris",
     "team": "mclaren"
    },
    {
+    "key": 44,
+    "pos": 5,
+    "pts": 283,
+    "wins": 1,
+    "name": "Lewis Hamilton",
+    "team": "ferrari"
+   },
+   {
     "key": 16,
     "pos": 6,
-    "pts": 256,
+    "pts": 262,
     "wins": 1,
     "name": "Charles Leclerc",
     "team": "ferrari"
@@ -55,7 +55,7 @@ window.LIVE = {
    {
     "key": 81,
     "pos": 7,
-    "pts": 182,
+    "pts": 200,
     "wins": 0,
     "name": "Oscar Piastri",
     "team": "mclaren"
@@ -63,7 +63,7 @@ window.LIVE = {
    {
     "key": 6,
     "pos": 8,
-    "pts": 126,
+    "pts": 130,
     "wins": 0,
     "name": "Isack Hadjar",
     "team": "redbullracing"
@@ -79,7 +79,7 @@ window.LIVE = {
    {
     "key": 10,
     "pos": 10,
-    "pts": 52,
+    "pts": 54,
     "wins": 0,
     "name": "Pierre Gasly",
     "team": "alpine"
@@ -103,7 +103,7 @@ window.LIVE = {
    {
     "key": 87,
     "pos": 13,
-    "pts": 23,
+    "pts": 24,
     "wins": 0,
     "name": "Oliver Bearman",
     "team": "haasf1team"
@@ -209,22 +209,22 @@ window.LIVE = {
    {
     "id": "mercedes",
     "pos": 1,
-    "pts": 709
+    "pts": 734
    },
    {
     "id": "ferrari",
     "pos": 2,
-    "pts": 531
-   },
-   {
-    "id": "redbullracing",
-    "pos": 3,
-    "pts": 456
+    "pts": 545
    },
    {
     "id": "mclaren",
+    "pos": 3,
+    "pts": 486
+   },
+   {
+    "id": "redbullracing",
     "pos": 4,
-    "pts": 456
+    "pts": 485
    },
    {
     "id": "racingbulls",
@@ -234,12 +234,12 @@ window.LIVE = {
    {
     "id": "alpine",
     "pos": 6,
-    "pts": 87
+    "pts": 89
    },
    {
     "id": "haasf1team",
     "pos": 7,
-    "pts": 31
+    "pts": 32
    },
    {
     "id": "audi",
@@ -352,7 +352,8 @@ window.LIVE = {
     "team": "mercedes"
    },
    "23": {
-    "start": "2026-12-06T13:00:00Z"
+    "winner": "Verstappen",
+    "team": "redbullracing"
    }
   },
   "hero": {
@@ -360,7 +361,7 @@ window.LIVE = {
    "stats": [
     [
      "Pontos",
-     "427"
+     "442"
     ],
     [
      "Vitórias",
@@ -368,16 +369,16 @@ window.LIVE = {
     ],
     [
      "Vantagem",
-     "+111"
+     "+101"
     ]
    ],
-   "lede": "Kimi Antonelli conquistou o título de 2026 com 427 pontos, 111 pontos à frente de Max Verstappen."
+   "lede": "Kimi Antonelli conquistou o título de 2026 com 442 pontos, 101 pontos à frente de Max Verstappen."
   },
   "status": "Antonelli é campeão de 2026",
   "en": {
    "hero": {
     "kicker": "2026 champion",
-    "lede": "Kimi Antonelli won the 2026 title with 427 points, 111 points ahead of Max Verstappen."
+    "lede": "Kimi Antonelli won the 2026 title with 442 points, 101 points ahead of Max Verstappen."
    },
    "status": "Antonelli is the 2026 champion",
    "updated": "Updated after round 23: Abu Dhabi, 6 Dec."
@@ -389,49 +390,49 @@ window.LIVE = {
      "pos": 1,
      "name": "Kimi Antonelli",
      "team": "mercedes",
-     "pts": 427
+     "pts": 442
     },
     {
      "pos": 2,
      "name": "Max Verstappen",
      "team": "redbullracing",
-     "pts": 316
+     "pts": 341
     },
     {
      "pos": 3,
      "name": "George Russell",
      "team": "mercedes",
-     "pts": 282
+     "pts": 292
     },
     {
      "pos": 4,
-     "name": "Lewis Hamilton",
-     "team": "ferrari",
-     "pts": 275
+     "name": "Lando Norris",
+     "team": "mclaren",
+     "pts": 286
     },
     {
      "pos": 5,
-     "name": "Lando Norris",
-     "team": "mclaren",
-     "pts": 274
+     "name": "Lewis Hamilton",
+     "team": "ferrari",
+     "pts": 283
     },
     {
      "pos": 6,
      "name": "Charles Leclerc",
      "team": "ferrari",
-     "pts": 256
+     "pts": 262
     },
     {
      "pos": 7,
      "name": "Oscar Piastri",
      "team": "mclaren",
-     "pts": 182
+     "pts": 200
     },
     {
      "pos": 8,
      "name": "Isack Hadjar",
      "team": "redbullracing",
-     "pts": 126
+     "pts": 130
     },
     {
      "pos": 9,
@@ -443,7 +444,7 @@ window.LIVE = {
      "pos": 10,
      "name": "Pierre Gasly",
      "team": "alpine",
-     "pts": 52
+     "pts": 54
     },
     {
      "pos": 11,
@@ -461,7 +462,7 @@ window.LIVE = {
      "pos": 13,
      "name": "Oliver Bearman",
      "team": "haasf1team",
-     "pts": 23
+     "pts": 24
     },
     {
      "pos": 14,
@@ -541,25 +542,25 @@ window.LIVE = {
      "pos": 1,
      "name": "Mercedes",
      "team": "mercedes",
-     "pts": 709
+     "pts": 734
     },
     {
      "pos": 2,
      "name": "Ferrari",
      "team": "ferrari",
-     "pts": 531
+     "pts": 545
     },
     {
      "pos": 3,
-     "name": "Red Bull Racing",
-     "team": "redbullracing",
-     "pts": 456
+     "name": "McLaren",
+     "team": "mclaren",
+     "pts": 486
     },
     {
      "pos": 4,
-     "name": "McLaren",
-     "team": "mclaren",
-     "pts": 456
+     "name": "Red Bull Racing",
+     "team": "redbullracing",
+     "pts": 485
     },
     {
      "pos": 5,
@@ -571,13 +572,13 @@ window.LIVE = {
      "pos": 6,
      "name": "Alpine",
      "team": "alpine",
-     "pts": 87
+     "pts": 89
     },
     {
      "pos": 7,
      "name": "Haas",
      "team": "haasf1team",
-     "pts": 31
+     "pts": 32
     },
     {
      "pos": 8,

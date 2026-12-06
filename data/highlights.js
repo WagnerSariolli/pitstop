@@ -1637,7 +1637,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:12.512Z"
+   "photosChecked": "2026-12-06T23:22:35.013Z"
   },
   "21": {
    "videos": [
@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:13.002Z"
+   "photosChecked": "2026-12-06T23:22:35.526Z"
   },
   "22": {
    "videos": [
@@ -1745,7 +1745,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:13.518Z"
+   "photosChecked": "2026-12-06T23:22:36.028Z"
   },
   "23": {
    "videos": [
@@ -1758,10 +1758,34 @@ window.HIGHLIGHTS = {
      "ext": true
     },
     {
+     "id": "JC1NPJ8rGKI",
+     "kind": "epic",
+     "prio": 4,
+     "title": "Max Verstappen's Fastest Lap | 2026 Abu Dhabi Grand Prix | DHL",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "hYlaEcJ0bPg",
+     "kind": "epic",
+     "prio": 4,
+     "title": "Albon Clocks The Fastest Pit Stop! 💨 | 2026 Abu Dhabi Grand Prix | DHL",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "7blP3njKjfM",
      "kind": "react",
      "prio": 8,
      "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "LRkncdPXkcw",
+     "kind": "react",
+     "prio": 8,
+     "title": "Drivers React After The Race | 2026 Abu Dhabi Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     },
@@ -1772,17 +1796,10 @@ window.HIGHLIGHTS = {
      "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
-    },
-    {
-     "id": "gyPX2bBwQQU",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Isack Hadjar's Maiden F1 Pole Lap! | 2026 Abu Dhabi Grand Prix | Pirelli",
-     "ch": "FORMULA 1",
-     "ext": true
     }
    ],
-   "photos": []
+   "photos": [],
+   "photosChecked": "2026-12-06T23:22:36.530Z"
   }
  },
  "motogp": {
@@ -2815,7 +2832,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:14.050Z"
+   "photosChecked": "2026-12-06T23:22:37.037Z"
   },
   "21": {
    "videos": [
@@ -2863,7 +2880,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:14.555Z"
+   "photosChecked": "2026-12-06T23:22:37.538Z"
   },
   "22": {
    "videos": [
@@ -2911,7 +2928,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:15.050Z"
+   "photosChecked": "2026-12-06T23:22:38.048Z"
   }
  },
  "wec": {
@@ -3411,7 +3428,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-05T17:59:15.648Z"
+   "photosChecked": "2026-12-06T23:22:38.572Z"
   }
  },
  "wrc": {
