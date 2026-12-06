@@ -1750,6 +1750,14 @@ window.HIGHLIGHTS = {
   "23": {
    "videos": [
     {
+     "id": "gYVEQWkpIMA",
+     "kind": "race",
+     "prio": 1,
+     "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "7blP3njKjfM",
      "kind": "react",
      "prio": 8,
