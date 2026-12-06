@@ -1,8 +1,8 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-11-30T00:15:20.824Z",
+ "generated": "2026-12-06T00:04:14.535Z",
  "f1": {
-  "round": 22,
+  "round": 23,
   "drivers": [
    {
     "key": 12,
@@ -356,7 +356,7 @@ window.LIVE = {
    }
   },
   "hero": {
-   "kicker": "Líder do campeonato · após 22 de 23 etapas",
+   "kicker": "Campeão 2026",
    "stats": [
     [
      "Pontos",
@@ -371,18 +371,18 @@ window.LIVE = {
      "+111"
     ]
    ],
-   "lede": "Kimi Antonelli lidera o campeonato com 427 pontos e 111 pontos de vantagem sobre Max Verstappen, depois de 22 de 23 etapas."
+   "lede": "Kimi Antonelli conquistou o título de 2026 com 427 pontos, 111 pontos à frente de Max Verstappen."
   },
-  "status": "Antonelli lidera com 111 pts de vantagem",
+  "status": "Antonelli é campeão de 2026",
   "en": {
    "hero": {
-    "kicker": "Championship leader · after 22 of 23 rounds",
-    "lede": "Kimi Antonelli leads the championship with 427 points, 111 points clear of Max Verstappen, after 22 of 23 rounds."
+    "kicker": "2026 champion",
+    "lede": "Kimi Antonelli won the 2026 title with 427 points, 111 points ahead of Max Verstappen."
    },
-   "status": "Antonelli leads by 111 pts",
-   "updated": "Updated after round 22: Qatar, 29 Nov."
+   "status": "Antonelli is the 2026 champion",
+   "updated": "Updated after round 23: Abu Dhabi, 6 Dec."
   },
-  "updated": "Atualizado após a etapa 22: Catar, 29 nov.",
+  "updated": "Atualizado após a etapa 23: Abu Dhabi, 06 dez.",
   "standings": [
    [
     {

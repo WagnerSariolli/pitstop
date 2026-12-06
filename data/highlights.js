@@ -1750,10 +1750,26 @@ window.HIGHLIGHTS = {
   "23": {
    "videos": [
     {
+     "id": "7blP3njKjfM",
+     "kind": "react",
+     "prio": 8,
+     "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "slwwnfLeQyM",
      "kind": "qualifying",
      "prio": 9,
      "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
+     "id": "gyPX2bBwQQU",
+     "kind": "qualifying",
+     "prio": 9,
+     "title": "Isack Hadjar's Maiden F1 Pole Lap! | 2026 Abu Dhabi Grand Prix | Pirelli",
      "ch": "FORMULA 1",
      "ext": true
     }
