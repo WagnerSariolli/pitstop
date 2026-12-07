@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update-data.mjs. Não edite à mão.
 window.LIVE = {
- "generated": "2026-12-06T23:22:30.883Z",
+ "generated": "2026-12-07T08:11:06.420Z",
  "f1": {
   "round": 23,
   "drivers": [
@@ -23,7 +23,7 @@ window.LIVE = {
    {
     "key": 63,
     "pos": 3,
-    "pts": 292,
+    "pts": 294,
     "wins": 3,
     "name": "George Russell",
     "team": "mercedes"
@@ -31,7 +31,7 @@ window.LIVE = {
    {
     "key": 1,
     "pos": 4,
-    "pts": 286,
+    "pts": 284,
     "wins": 3,
     "name": "Lando Norris",
     "team": "mclaren"
@@ -209,7 +209,7 @@ window.LIVE = {
    {
     "id": "mercedes",
     "pos": 1,
-    "pts": 734
+    "pts": 736
    },
    {
     "id": "ferrari",
@@ -217,14 +217,14 @@ window.LIVE = {
     "pts": 545
    },
    {
-    "id": "mclaren",
+    "id": "redbullracing",
     "pos": 3,
-    "pts": 486
+    "pts": 485
    },
    {
-    "id": "redbullracing",
+    "id": "mclaren",
     "pos": 4,
-    "pts": 485
+    "pts": 484
    },
    {
     "id": "racingbulls",
@@ -402,13 +402,13 @@ window.LIVE = {
      "pos": 3,
      "name": "George Russell",
      "team": "mercedes",
-     "pts": 292
+     "pts": 294
     },
     {
      "pos": 4,
      "name": "Lando Norris",
      "team": "mclaren",
-     "pts": 286
+     "pts": 284
     },
     {
      "pos": 5,
@@ -542,7 +542,7 @@ window.LIVE = {
      "pos": 1,
      "name": "Mercedes",
      "team": "mercedes",
-     "pts": 734
+     "pts": 736
     },
     {
      "pos": 2,
@@ -552,15 +552,15 @@ window.LIVE = {
     },
     {
      "pos": 3,
-     "name": "McLaren",
-     "team": "mclaren",
-     "pts": 486
-    },
-    {
-     "pos": 4,
      "name": "Red Bull Racing",
      "team": "redbullracing",
      "pts": 485
+    },
+    {
+     "pos": 4,
+     "name": "McLaren",
+     "team": "mclaren",
+     "pts": 484
     },
     {
      "pos": 5,
