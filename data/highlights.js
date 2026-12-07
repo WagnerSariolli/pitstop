@@ -1774,6 +1774,14 @@ window.HIGHLIGHTS = {
      "ext": true
     },
     {
+     "id": "AZ_fHCThJtE",
+     "kind": "radio",
+     "prio": 7,
+     "title": "Radio Rewind | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "7blP3njKjfM",
      "kind": "react",
      "prio": 8,
@@ -1786,14 +1794,6 @@ window.HIGHLIGHTS = {
      "kind": "react",
      "prio": 8,
      "title": "Drivers React After The Race | 2026 Abu Dhabi Grand Prix",
-     "ch": "FORMULA 1",
-     "ext": true
-    },
-    {
-     "id": "slwwnfLeQyM",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     }
