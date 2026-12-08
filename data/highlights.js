@@ -1774,6 +1774,14 @@ window.HIGHLIGHTS = {
      "ext": true
     },
     {
+     "id": "tanMSD59hc8",
+     "kind": "onboard",
+     "prio": 5,
+     "title": "Top 10 Onboards | 2026 Abu Dhabi Grand Prix",
+     "ch": "FORMULA 1",
+     "ext": true
+    },
+    {
      "id": "AZ_fHCThJtE",
      "kind": "radio",
      "prio": 7,
@@ -1786,14 +1794,6 @@ window.HIGHLIGHTS = {
      "kind": "react",
      "prio": 8,
      "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",
-     "ch": "FORMULA 1",
-     "ext": true
-    },
-    {
-     "id": "LRkncdPXkcw",
-     "kind": "react",
-     "prio": 8,
-     "title": "Drivers React After The Race | 2026 Abu Dhabi Grand Prix",
      "ch": "FORMULA 1",
      "ext": true
     }
