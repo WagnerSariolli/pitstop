@@ -1691,7 +1691,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-08T07:42:31.194Z"
+   "photosChecked": "2026-12-09T20:58:12.753Z"
   },
   "22": {
    "videos": [
@@ -1745,7 +1745,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-08T07:42:31.708Z"
+   "photosChecked": "2026-12-09T20:58:13.350Z"
   },
   "23": {
    "videos": [
@@ -1799,7 +1799,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-08T07:42:32.199Z"
+   "photosChecked": "2026-12-09T20:58:13.965Z"
   }
  },
  "motogp": {
@@ -2880,7 +2880,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-08T07:42:32.847Z"
+   "photosChecked": "2026-12-09T20:58:14.685Z"
   },
   "22": {
    "videos": [
@@ -2928,7 +2928,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-08T07:42:33.341Z"
+   "photosChecked": "2026-12-09T20:58:15.298Z"
   }
  },
  "wec": {
