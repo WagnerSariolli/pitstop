@@ -1699,7 +1699,7 @@ window.HIGHLIGHTS = {
      "link": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_2026_Las_Vegas_GP_FP2.jpg"
     }
    ],
-   "photosChecked": "2026-12-13T17:42:18.578Z"
+   "photosChecked": "2026-12-15T05:07:45.786Z"
   },
   "22": {
    "videos": [
@@ -1753,7 +1753,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-13T17:42:19.081Z"
+   "photosChecked": "2026-12-15T05:07:46.261Z"
   },
   "23": {
    "videos": [
@@ -1807,7 +1807,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-13T17:42:19.573Z"
+   "photosChecked": "2026-12-15T05:07:46.735Z"
   }
  },
  "motogp": {
@@ -2888,7 +2888,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-13T17:42:20.090Z"
+   "photosChecked": "2026-12-15T05:08:18.241Z"
   },
   "22": {
    "videos": [
@@ -2936,7 +2936,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-13T17:42:20.600Z"
+   "photosChecked": "2026-12-15T05:08:18.714Z"
   }
  },
  "wec": {
