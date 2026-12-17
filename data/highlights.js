@@ -2414,6 +2414,13 @@ window.HIGHLIGHTS = {
   "12": {
    "videos": [
     {
+     "id": "YtvFvNZMj1I",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS ⚽ 2026 British GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "Q1UigSCi00Q",
      "kind": "moments",
      "prio": 2,
@@ -2446,13 +2453,6 @@ window.HIGHLIGHTS = {
      "kind": "qualifying",
      "prio": 9,
      "title": "Crazy fight for pole position in the last 5 minutes of MotoGP Q2 🔥 | 2026 British GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "01GZ-ZADyks",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Destroying lap records in the last 5 mins of MotoGP Practice 💣 | 2026 British GP",
      "ch": "MotoGP"
     }
    ],
