@@ -2462,6 +2462,13 @@ window.HIGHLIGHTS = {
   "13": {
    "videos": [
     {
+     "id": "cCkLmUE1wUY",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS 🧱 2026 Aragon GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "WIQ0h3CsQcM",
      "kind": "moments",
      "prio": 2,
@@ -2494,13 +2501,6 @@ window.HIGHLIGHTS = {
      "kind": "qualifying",
      "prio": 9,
      "title": "INCREDIBLE fight for pole position in the last 5 minutes of MotoGP Q2 🤯 | 2026 Aragon GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "IfcxE2FrQ-c",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Lap record gets shattered in the last 5 minutes of MotoGP Practice 🚨 | 2026 Aragon GP",
      "ch": "MotoGP"
     }
    ],
