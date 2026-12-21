@@ -2510,6 +2510,13 @@ window.HIGHLIGHTS = {
   "14": {
    "videos": [
     {
+     "id": "CmZzj9qaIG4",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS 👊 2026 San Marino GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "NekLDLj_zYc",
      "kind": "moments",
      "prio": 2,
@@ -2542,13 +2549,6 @@ window.HIGHLIGHTS = {
      "kind": "qualifying",
      "prio": 9,
      "title": "Lap record broken in the last 5 minutes of MotoGP Q2 ⏱️ | 2026 San Marino GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "A-pKYisUSbE",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Only fast laps allowed in the last 5 minutes of MotoGP Practice 🚀 | 2026 San Marino GP",
      "ch": "MotoGP"
     }
    ],
