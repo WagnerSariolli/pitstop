@@ -2558,6 +2558,13 @@ window.HIGHLIGHTS = {
   "15": {
    "videos": [
     {
+     "id": "qzqvWzmWKmA",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS 🐂 2026 Austrian GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "8ypX7J7taYU",
      "kind": "moments",
      "prio": 2,
@@ -2590,13 +2597,6 @@ window.HIGHLIGHTS = {
      "kind": "sprint",
      "prio": 6,
      "title": "Martinator's rollercoaster Sprint ride 🎢 | 2026 Austrian GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "yJHZIef3DT8",
-     "kind": "sprint",
-     "prio": 6,
-     "title": "Top 3 Tissot Sprint moments 🤯 | 2026 Austrian GP",
      "ch": "MotoGP"
     }
    ],
