@@ -2579,6 +2579,13 @@ window.HIGHLIGHTS = {
      "ch": "MotoGP"
     },
     {
+     "id": "uIBCZo9ojpI",
+     "kind": "epic",
+     "prio": 4,
+     "title": "From the Inside: Pedro Acosta's maiden MotoGP win 🏆 | 2026 Austrian GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "qWer1abzovQ",
      "kind": "sprint",
      "prio": 6,
@@ -2590,13 +2597,6 @@ window.HIGHLIGHTS = {
      "kind": "sprint",
      "prio": 6,
      "title": "Top 3 Tissot Sprint moments 🤯 | 2026 Austrian GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "2cQ91lzpibY",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "A heavyweight fight in the last 5 minutes of MotoGP Q2 ⚔️ | 2026 Austrian GP",
      "ch": "MotoGP"
     }
    ],
