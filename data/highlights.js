@@ -1753,7 +1753,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-22T01:25:22.195Z"
+   "photosChecked": "2026-12-23T02:20:26.210Z"
   },
   "23": {
    "videos": [
@@ -1807,7 +1807,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-22T01:25:22.810Z"
+   "photosChecked": "2026-12-23T02:20:26.679Z"
   }
  },
  "motogp": {
@@ -2936,7 +2936,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-22T01:25:23.612Z"
+   "photosChecked": "2026-12-23T02:20:27.276Z"
   }
  },
  "wec": {
