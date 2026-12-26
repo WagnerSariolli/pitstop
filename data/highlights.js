@@ -2606,6 +2606,13 @@ window.HIGHLIGHTS = {
   "16": {
    "videos": [
     {
+     "id": "JrtROBxg62w",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS 🏯 2026 Japanese GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "s83vdiOOVWw",
      "kind": "moments",
      "prio": 2,
@@ -2638,13 +2645,6 @@ window.HIGHLIGHTS = {
      "kind": "sprint",
      "prio": 6,
      "title": "Top 3 Tissot Sprint moments 🔥 | 2026 Japanese GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "dFHbaKv0qlQ",
-     "kind": "qualifying",
-     "prio": 9,
-     "title": "Lap record DESTROYED in the last 5 minutes of MotoGP Q2 🤯 | 2026 Japanese GP",
      "ch": "MotoGP"
     }
    ],
