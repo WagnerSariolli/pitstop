@@ -1753,7 +1753,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-27T14:37:33.133Z"
+   "photosChecked": "2026-12-28T17:49:18.828Z"
   },
   "23": {
    "videos": [
@@ -1807,7 +1807,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-27T14:37:33.644Z"
+   "photosChecked": "2026-12-28T17:49:19.420Z"
   }
  },
  "motogp": {
@@ -2654,6 +2654,13 @@ window.HIGHLIGHTS = {
   "17": {
    "videos": [
     {
+     "id": "NIauyjAkXUk",
+     "kind": "race",
+     "prio": 1,
+     "title": "MotoGP HIGHLIGHTS 💪 2026 Indonesian GP",
+     "ch": "MotoGP"
+    },
+    {
      "id": "BNdINLkDUvQ",
      "kind": "moments",
      "prio": 2,
@@ -2686,13 +2693,6 @@ window.HIGHLIGHTS = {
      "kind": "epic",
      "prio": 4,
      "title": "Full Turn 1 chaos + Fernandez, Bezzecchi, Marquez and Diggia's reactions! 💥🗣️ | 2026 Indonesian GP",
-     "ch": "MotoGP"
-    },
-    {
-     "id": "mTFcMnhyvCo",
-     "kind": "epic",
-     "prio": 4,
-     "title": "Grand Prix Build Up | 2026 Indonesian GP",
      "ch": "MotoGP"
     }
    ],
@@ -2936,7 +2936,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-27T14:37:34.228Z"
+   "photosChecked": "2026-12-28T17:49:20.128Z"
   }
  },
  "wec": {
