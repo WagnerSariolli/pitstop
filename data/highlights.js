@@ -1807,7 +1807,7 @@ window.HIGHLIGHTS = {
     }
    ],
    "photos": [],
-   "photosChecked": "2026-12-28T17:49:19.420Z"
+   "photosChecked": "2026-12-29T18:00:32.024Z"
   }
  },
  "motogp": {
